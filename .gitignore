@@ -1,0 +1,10 @@
+.idea/
+venv/
+__pycache__/
+*.pyc
+
+Videos - Shortcut.lnk
+sample.mp4
+out.mp4
+test.csv
+test_interpolated.csv
